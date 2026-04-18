@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editors / IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Claude Code
+.claude/
+
+# Build artefacts LaTeX / PDF
+*.aux
+*.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Temp
+*.tmp
+*.bak
